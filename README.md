@@ -1,1 +1,1 @@
-# addictedto
+Web de ADDICTED TO (addictedtothegame.github.io). HTML, CSS y JS sin dependencias: `index.html`, `privacy.html`, `style.css`, `script.js` y la carpeta `a/` con imágenes, letras, vídeos y sonidos del juego.

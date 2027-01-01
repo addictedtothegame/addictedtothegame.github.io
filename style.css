@@ -1,2 +1,176 @@
-@font-face{font-family:'Limelight';src:url('assets/limelight.woff2') format('woff2');font-display:swap}:root{--font:'Limelight',Georgia,serif;color-scheme:dark;--gold:#e5bd75;--muted:#b6a48b;--red:#5a201d}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#100b09;color:#f2e5ce;font:17px/1.6 var(--font);font-synthesis:none}body:after{content:'';position:fixed;inset:0;pointer-events:none;z-index:9;background:repeating-linear-gradient(0deg,transparent 0 3px,#0002 3px 4px);opacity:.5}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}header{position:absolute;z-index:3;top:0;width:100%;display:flex;justify-content:space-between;align-items:center;padding:24px 6%;border-bottom:1px solid #e5bd7533;background:#100b0980}.brand{font:22px var(--font);letter-spacing:3px;color:var(--gold);line-height:1.1}.brand small{display:block;font:11px var(--font);letter-spacing:2px;margin-top:5px}nav{display:flex;gap:24px;align-items:center}nav a{font-size:15px;text-transform:uppercase;letter-spacing:1px}nav button{background:transparent;border:1px solid #e5bd7566;padding:5px 12px}.hero{min-height: min(900px,100svh);height:auto;display:grid;place-items:center;position:relative;text-align:center;padding:120px 20px 70px;background:radial-gradient(ellipse at center,#180b0755,#080504e8),linear-gradient(0deg,#100b09,transparent 40%),url('assets/casino.webp') center/cover}.hero-content{max-width:1000px;width:100%}.eyebrow{font-size:14px;letter-spacing:3px;color:var(--gold)}.logo{width:min(100%,850px);display:block;margin:-15px auto -25px;mix-blend-mode:screen}.tag{font:clamp(22px,4vw,36px) var(--font);margin:0 0 30px}.cta{display:inline-block;background:linear-gradient(135deg,#e9c884,#b17b35);color:#1b1009;font-size:15px;letter-spacing:2px;padding:17px 30px;border:1px solid #f1d49a;box-shadow:0 0 30px #bd782a33;transition:transform .2s,filter .2s}.cta:hover{transform:translateY(-3px);filter:brightness(1.2)}.status,.corner{font:13px var(--font);letter-spacing:2px;color:var(--muted)}.status{margin-top:24px}.corner{position:absolute;bottom:20px;right:5%}.ticker{overflow:hidden;text-align:center;background:#54201c;border-block:1px solid #a87b45;padding:12px;color:var(--gold);font:13px var(--font);letter-spacing:3px}.section{max-width:1200px;margin:auto;padding:85px 5%}h1,h2{font-family:var(--font);font-weight:normal;line-height:1.1;margin:12px 0 20px}h1,h2{font-size:clamp(36px,6vw,68px)}.intro{max-width:720px;color:var(--muted);font-size:19px}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}.features article{padding:26px;border:1px solid #b98b4d44;background:linear-gradient(145deg,#2c1511,#15100c)}.features span{font:15px var(--font);color:var(--gold)}.features h2{font-size:27px}.features p,.section>p:not(.eyebrow){color:var(--muted)}.watch{display:grid;grid-template-columns:1fr 1fr;align-items:center;background:#23110d;border-block:1px solid #b98b4d44;overflow:hidden}.watch img{width:100%;height:420px;object-fit:contain;background:#100b09;image-rendering:pixelated}.watch div{padding:8%}.gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px}.gallery button{padding:0;border:1px solid #b98b4d55;background:#000;overflow:hidden}.gallery button:first-child{grid-column:1/-1}.gallery img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;transition:transform .3s}.gallery button:hover img{transform:scale(1.035)}.end{text-align:center;padding:85px 20px;background:radial-gradient(ellipse,#54201c,#100b09 75%)}footer{border-top:1px solid #b98b4d44;padding:25px 6%;font-size:14px;color:var(--muted);display:flex;justify-content:space-between;gap:15px}dialog{background:#100b09;border:1px solid var(--gold);padding:10px;max-width:95vw;max-height:95vh}dialog::backdrop{background:#000d}dialog img{max-width:90vw;max-height:80vh;display:block}dialog button{display:block;margin-left:auto;background:none;border:0;font-size:26px}a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:4px}@media(max-width:650px){header{padding:16px 4%}.brand{font-size:14px;letter-spacing:1px}.brand small{font-size:9px;letter-spacing:.5px}nav{gap:10px}nav a{font-size:12px;letter-spacing:0}.features,.watch,.gallery{grid-template-columns:1fr}.watch img{height:300px}.section{padding:55px 6%}.hero{min-height:80svh}.logo{margin:0 auto -10px}footer{flex-direction:column}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
-.legal{max-width:860px;padding-top:140px}.legal h1{font-size:clamp(34px,6vw,56px)}.legal h2{font-size:26px;margin:44px 0 12px;color:var(--gold)}.legal p,.legal li{color:var(--muted);font-size:18px;line-height:1.7}.legal li{margin-bottom:8px}.legal ul{padding-left:22px}.legal a,footer a{color:var(--gold);text-decoration:underline;overflow-wrap:anywhere}html[lang=en] .es,html[lang=es] .en{display:none}footer{flex-wrap:wrap}
+/* ADDICTED TO. Colores sacados del propio juego: telón, latón, hueso y sangre. */
+@font-face{font-family:Limelight;src:url(a/Limelight.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Special Elite";src:url(a/SpecialElite.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Anton;src:url(a/Anton.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Permanent Marker";src:url(a/PermanentMarker.woff2) format("woff2");font-display:swap}
+:root{--gold:#dbad5c;--bone:#d8ccb2;--blood:#d3251b;--velvet:#3a0508;--dark:#070102;--side:clamp(1.25rem,5vw,5rem)}
+*{box-sizing:border-box;margin:0}
+html{background:var(--dark);overflow-x:clip;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+main>section{overflow-x:clip}
+body{color:var(--bone);font:1.125rem/1.55 "Special Elite",Georgia,serif;overflow-x:clip}
+body::after{content:"";position:fixed;inset:0;background:url(a/grano.png);opacity:.5;mix-blend-mode:overlay;pointer-events:none;z-index:50}
+html[lang=es] [lang=en],html[lang=en] [lang=es]{display:none!important}
+img,video{display:block;max-width:100%;height:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+a{color:inherit;text-underline-offset:.2em}
+button{font:inherit;color:inherit;background:none;border:0;padding:0}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+@media (hover:hover) and (pointer:fine){html{cursor:url(a/mano.png) 14 4,auto}a,button{cursor:url(a/mano.png) 14 4,pointer}}
+
+.gold{font:400 clamp(2.5rem,6.2vw,5.5rem)/1.02 Limelight,Georgia,serif;text-wrap:balance;color:var(--gold);
+  background:linear-gradient(#f3cf82,#c98f37 60%,#8f5a1c);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+  -webkit-mask:url(a/desgaste.webp) 0 0/420px;mask:url(a/desgaste.webp) 0 0/420px;padding-bottom:.08em}
+/* Los botones del juego: palabra sobre una mancha de hollín */
+.word{position:relative;isolation:isolate;font:400 1.1rem/1 Limelight,Georgia,serif;color:var(--bone);padding:.85em 1.1em;transition:color .15s}
+.word::before{content:"";position:absolute;inset:-20% -8%;background:url(a/mancha.webp) center/100% 100%;opacity:0;z-index:-1;transition:opacity .15s}
+.word:hover,.word[aria-pressed=true]{color:var(--gold)}
+.word:hover::before,.word[aria-pressed=true]::before,.word.big::before{opacity:1}
+.word.big{font-size:clamp(1.35rem,2.2vw,1.8rem);color:var(--gold)}
+.word.big:hover{color:#ffe0a0}
+
+.top{position:absolute;inset:0 0 auto;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:1rem var(--side);overflow:clip}
+.house{font:400 1.35rem/1 Limelight,Georgia,serif;color:var(--gold);text-decoration:none}
+.house span{display:block;font-size:.72em;color:var(--bone);margin-top:.15em}
+.top .word{margin-right:-1.1em}
+
+/* Portada */
+.hero{position:relative;height:100svh;min-height:32rem;overflow:hidden;background:#1a0204}
+.hero>video,.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero-still,.hero-tall{display:none}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:27%;background:linear-gradient(transparent,rgb(7 1 2/.75) 62%,var(--dark));pointer-events:none}
+.hero-foot{position:absolute;inset:auto 0 0;z-index:2;padding:0 var(--side) clamp(1.5rem,4vh,3rem);display:flex;justify-content:space-between;align-items:center;gap:1rem 2rem}
+.hero-foot p{font-size:clamp(1.1rem,1.6vw,1.4rem);max-width:28ch}
+@media (min-aspect-ratio:1/1){.hero>video,.hero-still{height:calc(100% - 4.5rem)!important}}
+@media (max-aspect-ratio:1/1){
+  .hero{background:#1a0204 url(a/hero0.webp) 50% 0/cover}
+  .hero-wide{display:none}.hero .hero-tall{display:block;inset:4.2rem 0 auto;height:auto;max-height:calc(100svh - 6rem);object-fit:cover;object-position:50% 0;-webkit-mask:linear-gradient(transparent,#000 5% 78%,transparent);mask:linear-gradient(transparent,#000 5% 78%,transparent)}
+  .hero-foot{flex-direction:column;align-items:center;text-align:center;gap:.5rem}
+}
+
+/* La celda */
+.cell{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center;gap:clamp(1.5rem,4vw,5rem);padding:clamp(3rem,9vw,8rem) var(--side) 0 0}
+.cell img{-webkit-mask:linear-gradient(90deg,#000 80%,transparent),linear-gradient(transparent,#000 12% 82%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,#000 80%,transparent),linear-gradient(transparent,#000 12% 82%,transparent);mask-composite:intersect}
+blockquote{font:400 clamp(2.3rem,4.7vw,4.6rem)/1.08 Anton,Impact,sans-serif;color:#efe6d2;text-wrap:balance;margin-bottom:1.4rem}
+blockquote b{font-weight:400;color:var(--blood)}
+.cell p{max-width:36ch;font-size:1.25rem}
+
+/* Tres días: el reloj de la casa no tiene agujas; la que se mueve es tu tiempo */
+.days{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding:0 var(--side)}
+.clock-wrap{position:sticky;top:0;height:100vh;height:100svh;display:grid;place-items:center}
+.clock{position:relative;width:min(100%,86svh);aspect-ratio:1}
+.clock img{-webkit-mask:radial-gradient(closest-side,#000 62%,transparent 98%);mask:radial-gradient(closest-side,#000 62%,transparent 98%);filter:brightness(var(--lit,1));transition:filter .7s}
+.hand{position:absolute;z-index:1;left:48.3%;top:49.9%;width:1.1%;height:22%;margin:-22% 0 0 -.55%;background:#1b0d08;border-radius:50% 50% 2px 2px/12% 12% 2px 2px;transform-origin:50% 100%;transform:rotate(var(--turn,0deg));filter:brightness(var(--lit,1));box-shadow:3px 3px 4px rgb(0 0 0/.35)}
+.beam{position:absolute;inset:0;background:url(a/reloj.webp) 0 0/100%;filter:brightness(1.15);-webkit-mask:radial-gradient(closest-side,#000 35%,rgb(0 0 0/.25) 62%,transparent) 50% 50%/46% 46% no-repeat;mask:radial-gradient(closest-side,#000 35%,rgb(0 0 0/.25) 62%,transparent) 50% 50%/46% 46% no-repeat;opacity:0;transition:opacity .7s}
+.clock[data-now=close]{--lit:.13}.clock[data-now=close] .beam{opacity:1;animation:search 7s ease-in-out infinite alternate}
+.clock[data-now=night]{--lit:.05}
+@keyframes search{0%{-webkit-mask-position:22% 24%;mask-position:22% 24%}50%{-webkit-mask-position:74% 46%;mask-position:74% 46%}100%{-webkit-mask-position:42% 82%;mask-position:42% 82%}}
+.days-text{position:relative;padding:22vh 0 18vh clamp(0rem,3vw,3rem)}
+.step{min-height:62vh;display:flex;flex-direction:column;justify-content:center;max-width:26rem}
+.step h3{font:400 clamp(2rem,3.4vw,3rem)/1.1 Limelight,Georgia,serif;color:var(--gold);margin-bottom:.6rem}
+.step p{font-size:1.35rem;line-height:1.45}
+.js .step{opacity:.28;transition:opacity .5s}.js .step.on{opacity:1}
+
+/* Los matones */
+.thugs{position:relative;display:grid;min-height:100vh;align-items:center;overflow:clip}
+.thugs img{grid-area:1/1;justify-self:end;height:min(112vh,1100px);width:auto;max-width:none;-webkit-mask:linear-gradient(transparent,#000 15% 75%,transparent),linear-gradient(90deg,transparent,#000 30%);-webkit-mask-composite:source-in;mask:linear-gradient(transparent,#000 15% 75%,transparent),linear-gradient(90deg,transparent,#000 30%);mask-composite:intersect}
+.threat{grid-area:1/1;position:relative;padding:0 var(--side);font:400 clamp(3.2rem,9.5vw,9.5rem)/.98 Anton,Impact,sans-serif;color:var(--blood);max-width:8ch;min-width:min(100%,6.2ch)}
+
+/* La máquina, contra el papel pintado de la casa */
+.play{position:relative;padding:clamp(4rem,10vw,8rem) var(--side) clamp(4rem,10vw,9rem);background:radial-gradient(70% 46% at 38% 34%,transparent,rgb(7 1 2/.72) 75%),linear-gradient(var(--dark),transparent 12% 84%,var(--dark)),url(a/papel.webp) 50% 0/360px}
+.play>.gold{text-align:center;margin-bottom:clamp(1.5rem,4vw,3rem)}
+.table{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(1.5rem,4vw,4rem);align-items:center;max-width:72rem;margin:auto}
+.machine{position:relative;aspect-ratio:1000/1300;width:100%;max-width:38rem;justify-self:end;filter:drop-shadow(0 30px 30px rgb(0 0 0/.65))}
+.machine>*{position:absolute}
+.cabinet{inset:0;width:100%;height:100%}
+#reels{left:18.7%;top:27.7%;width:62.6%;height:28.46%;z-index:1}
+.lever{left:88%;top:28.69%;width:7.1%;height:31%;background:url(a/palanca.webp) 0 0/600% 100%}
+.lcd{left:55.6%;top:56.7%;width:27%;height:2.15%;z-index:2;display:grid;place-items:center;font:400 clamp(.5rem,1.35vw,.86rem)/1 "Special Elite",monospace;color:#ff9e38;text-shadow:0 0 8px #ff7a00;white-space:nowrap}
+.machine.win .cabinet{animation:lights .25s steps(2) 7}
+@keyframes lights{50%{filter:brightness(1.7) saturate(1.15)}}
+.slip{max-width:27rem;font-size:1.15rem}
+.slip dl{margin:1.6rem 0 1.4rem}
+.slip dl div{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:.45rem 0;border-bottom:1px solid rgb(219 173 92/.35)}
+.slip dd{font:400 clamp(2rem,3.4vw,2.8rem)/1 Limelight,Georgia,serif;color:var(--gold)}
+.slip .owed dd{color:#ec4a3c}
+.stop{display:block;width:100%;padding:.55em 1em .5em;font:400 clamp(1.7rem,2.8vw,2.3rem)/1.1 Anton,Impact,sans-serif;color:#fbeed2;background:radial-gradient(#f2412a,#b01310 75%);border:3px solid #a06a24;border-radius:6px;box-shadow:0 7px 0 #4f0706,0 14px 22px rgb(0 0 0/.5)}
+.stop:active{transform:translateY(5px);box-shadow:0 2px 0 #4f0706,0 6px 10px rgb(0 0 0/.5)}
+.say{min-height:3.1em;margin-top:1.3rem;color:#ffe2a6}
+.small{font-size:1rem;color:#c0a98a}
+
+.photos{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(1.5rem,3vw,2.5rem) 0;max-width:72rem;margin:clamp(4rem,9vw,7rem) auto 0}
+figure{position:relative;background:#d9cfb8 linear-gradient(115deg,rgb(90 60 20/.22),transparent 40%,rgb(90 60 20/.28));padding:.8rem .8rem 1rem;transform:rotate(var(--r));box-shadow:0 14px 26px rgb(0 0 0/.55);transition:transform .25s}
+figure:hover{transform:rotate(0)}
+figure:nth-child(1){grid-column:1/6}figure:nth-child(2){grid-column:7/12;margin-top:2.5rem}
+figure:nth-child(3){grid-column:2/6;align-self:center}figure:nth-child(4){grid-column:6/13;margin-left:1.5rem}
+figure::before{content:"";position:absolute;left:50%;top:-.85rem;width:6.5rem;height:1.7rem;margin-left:-3.25rem;background:rgb(203 182 140/.78);transform:rotate(calc(var(--r)*-2.2));box-shadow:0 2px 4px rgb(0 0 0/.25)}
+figure img{width:100%}
+figcaption{text-align:center;color:#2a1a12;line-height:1.3;padding-top:.7rem}
+figcaption b{display:block;font:400 1.65rem/1.15 "Permanent Marker",cursive;color:#98140f}
+
+/* La mesa de todos */
+.purse img{width:100%;max-height:100vh;object-fit:cover;object-position:50% 30%;-webkit-mask:linear-gradient(transparent,#000 14% 80%,transparent);mask:linear-gradient(transparent,#000 14% 80%,transparent)}
+.purse div{padding:0 var(--side);max-width:60rem;margin:-1rem auto 0;text-align:center}
+.purse p{margin:1.2rem auto 0;max-width:38ch;font-size:1.3rem}
+
+/* El vigilante: su ojo sigue el cursor (o el dedo) */
+.guard{position:relative;overflow:clip;margin-top:clamp(3rem,8vw,7rem)}
+.guard-pic{position:relative;width:max(100%,112rem);aspect-ratio:16/9;left:50%;transform:translateX(-50.35%);-webkit-mask:linear-gradient(transparent,#000 10% 72%,transparent 98%);mask:linear-gradient(transparent,#000 10% 72%,transparent 98%)}
+.guard-pic>img{width:100%;height:100%}
+.eye{position:absolute;left:43.854%;top:22.407%;width:13.125%;height:14.63%;clip-path:polygon(0 50.6%,7.7% 36.2%,15.4% 24.4%,23.1% 15.1%,30.8% 8.2%,38.5% 3.8%,46.2% 1.6%,53.8% 1.4%,61.5% 3.2%,69.2% 7.2%,76.9% 13.7%,84.6% 22.6%,92.3% 34.1%,100% 48.1%,94.9% 58%,87.2% 70.7%,79.5% 80.9%,71.8% 88.5%,64.1% 93.7%,56.4% 96.7%,48.7% 97.5%,41% 96.4%,33.3% 93.1%,25.6% 87.5%,17.9% 79.4%,10.3% 68.8%,2.6% 55.6%)}
+.eye img{position:absolute;left:19.84%;top:3.8%;width:60.32%;max-width:none;transform:translate(var(--x,0),var(--y,0))}
+.guard h2{position:absolute;inset:auto 0 6%;text-align:center;padding:0 var(--side)}
+
+/* Capturas, vistas por las cámaras de la casa */
+.inside{padding:clamp(4rem,10vw,8rem) var(--side)}
+.screen{position:relative;max-width:76rem;margin:auto;aspect-ratio:2/1;overflow:hidden;border-radius:1.4rem/1.8rem;background:#000;box-shadow:0 0 0 .7rem #16100c,0 0 0 .85rem #3b2b1c,0 30px 60px rgb(0 0 0/.7)}
+.screen img{width:100%;height:100%;object-fit:cover}
+.screen::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(rgb(0 0 0/.22) 0 1px,transparent 1px 3px),radial-gradient(transparent 55%,rgb(0 0 0/.55))}
+.screen.cut img{animation:cut .32s steps(4)}
+@keyframes cut{0%{filter:brightness(4) contrast(3) grayscale(1);transform:translateY(-22%) scaleY(1.5)}50%{filter:brightness(.3) grayscale(1);transform:translateX(5%)}100%{filter:none;transform:none}}
+.inside-bar{max-width:76rem;margin:2.4rem auto 0;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem}
+.inside .gold{font-size:clamp(2.1rem,4vw,3.4rem)}
+
+/* El contrato */
+.deal{background:linear-gradient(var(--dark),transparent 22%),linear-gradient(90deg,var(--dark) 26%,transparent 52%),url(a/contrato.webp) right -19vw top 50%/max(100vw,160vh) auto no-repeat var(--dark);min-height:min(100vh,56rem);display:grid;align-items:center;padding:6rem var(--side)}
+.deal-text{max-width:31rem}.deal p{margin-top:1.1rem;font-size:1.25rem}.deal .word{margin:1.8rem 0 0 -1.1em}
+
+footer{display:flex;flex-wrap:wrap;gap:.6rem 2rem;justify-content:space-between;padding:1.6rem var(--side);font-size:1rem;color:#b9a78a;background:#040001}
+footer a{padding:.3rem 0}footer a:hover{color:var(--gold)}
+
+dialog{border:0;padding:0;margin:auto;background:#000;color:var(--bone);width:min(96vw,160vh);max-width:none}
+dialog video{width:100%;aspect-ratio:16/9}dialog::backdrop{background:rgb(4 0 1/.93)}
+dialog .word{display:block;margin:.4rem auto}
+
+/* Política de privacidad: una hoja sobre la mesa */
+.sheet{padding:7rem var(--side) 5rem;background:linear-gradient(transparent,var(--dark) 40rem),url(a/papel.webp) 50% 0/360px}
+.sheet article{max-width:46rem;margin:auto;background:#d9cfb8 linear-gradient(115deg,rgb(90 60 20/.2),transparent 40%,rgb(90 60 20/.25));color:#231610;padding:clamp(1.5rem,5vw,4rem);box-shadow:0 20px 40px rgb(0 0 0/.6)}
+.sheet h1{font:400 clamp(2.2rem,5vw,3.4rem)/1.05 Limelight,Georgia,serif;color:#7d100c;margin-bottom:1.2rem}
+.sheet h2{font:400 1.6rem/1.15 Limelight,Georgia,serif;color:#7d100c;margin:2.2rem 0 .7rem}
+.sheet p,.sheet ul{margin-bottom:1rem}.sheet li{margin-bottom:.5rem}.sheet ul{padding-left:1.3rem}
+.sheet a{overflow-wrap:anywhere}
+
+@media (max-width:52rem){
+  .cell{grid-template-columns:1fr;padding:2rem 0 0;gap:0}
+  .cell img{width:118%;max-width:none;margin-left:-9%;-webkit-mask:linear-gradient(transparent,#000 10% 78%,transparent);mask:linear-gradient(transparent,#000 10% 78%,transparent)}
+  .cell-text{padding:0 var(--side);margin-top:-2rem;position:relative}
+  .days{display:block;padding-top:5rem}
+  .clock-wrap{height:auto;top:0;z-index:1;background:linear-gradient(var(--dark) 88%,transparent)}
+  .clock{width:min(88vw,46svh)}
+  .days-text{padding:1rem 0 10vh}.days-text>.gold{margin-top:1rem}
+  .step{min-height:48svh}
+  .thugs{min-height:0;padding-top:0}.thugs img{justify-self:center;height:auto;width:118%;margin-left:-16%}
+  .threat{align-self:end;max-width:none;font-size:clamp(3rem,15vw,5rem);text-align:center;padding-bottom:1.5rem}
+  .table{grid-template-columns:1fr}.machine{justify-self:center;max-width:24rem}.slip{margin:auto}
+  .lcd{font-size:clamp(.42rem,2.1vw,.6rem)}
+  .photos{display:block}.photos figure{margin:0 0 2.6rem!important}.photos figure:nth-child(odd){width:88%}.photos figure:nth-child(even){width:88%;margin-left:12%!important}
+  .purse img{width:150%;max-width:none;margin-left:-25%}
+  .guard-pic{width:68rem}
+  .screen{aspect-ratio:4/3}.cams{display:flex;flex-wrap:wrap;margin-left:-1.1em}
+  .deal{background:linear-gradient(var(--dark),transparent 12% 30%,var(--dark) 49%),url(a/contrato.webp) 50% 0/auto 50% no-repeat var(--dark);align-items:end;min-height:50rem}
+  footer{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}
+  .hero-wide{display:none}.hero .hero-still{display:block}
+  @media (max-aspect-ratio:1/1){.hero .hero-still{display:none}}
+}
