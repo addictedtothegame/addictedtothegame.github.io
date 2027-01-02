@@ -47,6 +47,12 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0}
   .hero-foot{flex-direction:column;align-items:center;text-align:center;gap:.5rem}
 }
 
+/* Ventanas casi cuadradas (tablets): el título entero, con el telón alrededor */
+@media (min-aspect-ratio:1/1) and (max-aspect-ratio:17/10){
+  .hero{background:#0c0102}
+  .hero>video,.hero-still{inset:0 0 auto!important;top:calc((100% - 56.25vw)/2.6)!important;height:56.25vw!important;object-fit:contain;-webkit-mask:linear-gradient(transparent,#000 9% 88%,transparent);mask:linear-gradient(transparent,#000 9% 88%,transparent)}
+}
+
 /* La celda */
 .cell{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center;gap:clamp(1.5rem,4vw,5rem);padding:clamp(3rem,9vw,8rem) var(--side) 0 0}
 .cell img{-webkit-mask:linear-gradient(90deg,#000 80%,transparent),linear-gradient(transparent,#000 12% 82%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,#000 80%,transparent),linear-gradient(transparent,#000 12% 82%,transparent);mask-composite:intersect}
