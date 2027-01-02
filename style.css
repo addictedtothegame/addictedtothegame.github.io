@@ -175,6 +175,10 @@ dialog .word{display:block;margin:.4rem auto}
   .deal{background:linear-gradient(var(--dark),transparent 10% 34%,var(--dark) 51%),url(a/v_mesa.webp) 38% 0/auto 52% no-repeat var(--dark);align-items:end;min-height:50rem}
   footer{flex-direction:column}
 }
+@media (min-width:52.01rem) and (max-aspect-ratio:14/10){
+  .deal{background:linear-gradient(var(--dark),transparent 10% 40%,var(--dark) 63%),url(a/v_mesa.webp) 38% 0/auto 64% no-repeat var(--dark);align-items:end;min-height:max(100vh,56rem);padding-bottom:4rem}
+  .deal-text{max-width:38rem;margin:auto;text-align:center}.deal .word{margin-left:0}
+}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}
   .hero-wide{display:none}.hero .hero-still{display:block}
