@@ -177,7 +177,7 @@ dialog .word{display:block;margin:.4rem auto}
 }
 @media (min-width:52.01rem) and (max-aspect-ratio:14/10){
   .deal{background:linear-gradient(var(--dark),transparent 10% 40%,var(--dark) 63%),url(a/v_mesa.webp) 38% 0/auto 64% no-repeat var(--dark);align-items:end;min-height:max(100vh,56rem);padding-bottom:4rem}
-  .deal-text{max-width:38rem;margin:auto;text-align:center}.deal .word{margin-left:0}
+  .deal-text{max-width:38rem;margin:auto auto 0;text-align:center}.deal .word{margin-left:0}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}
