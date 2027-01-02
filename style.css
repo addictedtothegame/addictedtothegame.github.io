@@ -128,7 +128,7 @@ figcaption b{display:block;font:400 1.65rem/1.15 "Permanent Marker",cursive;colo
 
 /* Capturas, vistas por las cámaras de la casa */
 .inside{padding:clamp(4rem,10vw,8rem) var(--side)}
-.screen{position:relative;max-width:76rem;margin:auto;aspect-ratio:2/1;overflow:hidden;border-radius:1.4rem/1.8rem;background:#000;box-shadow:0 0 0 .7rem #16100c,0 0 0 .85rem #3b2b1c,0 30px 60px rgb(0 0 0/.7)}
+.screen{position:relative;max-width:76rem;margin:auto;aspect-ratio:16/9;overflow:hidden;border-radius:1.4rem/1.8rem;background:#000;box-shadow:0 0 0 .7rem #16100c,0 0 0 .85rem #3b2b1c,0 30px 60px rgb(0 0 0/.7)}
 .screen img{width:100%;height:100%;object-fit:cover}
 .screen::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(rgb(0 0 0/.22) 0 1px,transparent 1px 3px),radial-gradient(transparent 55%,rgb(0 0 0/.55))}
 .screen.cut img{animation:cut .32s steps(4)}
@@ -136,8 +136,8 @@ figcaption b{display:block;font:400 1.65rem/1.15 "Permanent Marker",cursive;colo
 .inside-bar{max-width:76rem;margin:2.4rem auto 0;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem}
 .inside .gold{font-size:clamp(2.1rem,4vw,3.4rem)}
 
-/* El contrato */
-.deal{background:linear-gradient(var(--dark),transparent 22%),linear-gradient(90deg,var(--dark) 26%,transparent 52%),url(a/contrato.webp) right -19vw top 50%/max(100vw,160vh) auto no-repeat var(--dark);min-height:min(100vh,56rem);display:grid;align-items:center;padding:6rem var(--side)}
+/* La mesa de blackjack, con el crupier esperando */
+.deal{background:linear-gradient(var(--dark),transparent 22%),linear-gradient(90deg,var(--dark) 26%,transparent 52%),url(a/v_mesa.webp) right -19vw top 50%/max(100vw,160vh) auto no-repeat var(--dark);min-height:min(100vh,56rem);display:grid;align-items:center;padding:6rem var(--side)}
 .deal-text{max-width:31rem}.deal p{margin-top:1.1rem;font-size:1.25rem}.deal .word{margin:1.8rem 0 0 -1.1em}
 
 footer{display:flex;flex-wrap:wrap;gap:.6rem 2rem;justify-content:space-between;padding:1.6rem var(--side);font-size:1rem;color:#b9a78a;background:#040001}
@@ -172,7 +172,7 @@ dialog .word{display:block;margin:.4rem auto}
   .purse img{width:150%;max-width:none;margin-left:-25%}
   .guard-pic{width:68rem}
   .screen{aspect-ratio:4/3}.cams{display:flex;flex-wrap:wrap;margin-left:-1.1em}
-  .deal{background:linear-gradient(var(--dark),transparent 12% 30%,var(--dark) 49%),url(a/contrato.webp) 50% 0/auto 50% no-repeat var(--dark);align-items:end;min-height:50rem}
+  .deal{background:linear-gradient(var(--dark),transparent 10% 34%,var(--dark) 51%),url(a/v_mesa.webp) 38% 0/auto 52% no-repeat var(--dark);align-items:end;min-height:50rem}
   footer{flex-direction:column}
 }
 @media (prefers-reduced-motion:reduce){
